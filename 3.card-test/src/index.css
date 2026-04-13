@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.card{
+  height: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 10px 10px 5px -2px rgba(0, 0, 0, 0.75);
+}
+
+.card-header img{
+  width: 100%;
+  margin: 0px 10px 0px 0px;
+  border-radius: 15px 15px 0px 0px;
+  
+}
+
+.post-time h5{
+  text-align: center;
+  color: rgb(255, 21, 0);
+  padding-bottom: 5px;
+
+}
+.main-content p{
+  text-align: center;
+  padding: 5px;
+}
+.post-name h2{
+  text-align: center;
+  padding-bottom: 4px;
+}
+
+.footer {
+  display: flex;          /* puts items in one row */
+  justify-content: space-around; /* space between them */
+  align-items: center;    /* vertically center */
+  background-color: chocolate;
+  margin-top: auto;
+  padding-top:10px;
+  padding-bottom: 5px;
+  border-radius: 0px 0px 15px 15px;;
+}
+
+
+.reads, .views, .comment {
+  color: white;
+  
+  text-align: center;     /* center text inside each block */
+}
+
+
